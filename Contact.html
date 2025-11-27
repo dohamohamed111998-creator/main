@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact — Doha Art Design</title>
+  <link rel="stylesheet" href="./task.css">
+</head>
+<body>
+
+<header class="nav">
+  <h2 class="logo">Doha Art Design</h2>
+  <nav>
+    <a href="./index.html">Home</a>
+    <a href="./Products.html">Products</a>
+    <a href="./Contact.html" class="active">Contact</a>
+  </nav>
+</header>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+  <p>We’d love to hear from you 🧡</p>
+
+  <form onsubmit="sendMessage(event)">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="phone" placeholder="WhatsApp Number" required>
+    <textarea id="msg" placeholder="Your message..." required></textarea>
+    <button class="btn">Send via WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Doha Art Design</p>
+</footer>
+
+<script src="./task.js"></script>
+</body>
+</html>
